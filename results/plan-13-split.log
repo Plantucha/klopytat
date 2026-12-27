@@ -1,0 +1,5 @@
+records 80 0s
+leaky {"found": 0.8047, "n": 0.0557, "em0": 1.0237, "ma0": 0.7602, "bw0": 0.2433, "arrStrict": 37.5241, "arrFph": 35.7999, "precision": 0.8756, "leaveOneQuietOut": [0.7915, 0.7976, 0.8299]} 35s
+mirror {"found": 0.7872, "n": 0.0203, "em0": 1.3379, "ma0": 1.3075, "bw0": 0.1622, "arrStrict": 32.7599, "arrFph": 31.6709, "precision": 0.8862, "leaveOneQuietOut": [0.7798, 0.783, 0.8175]} 62s
+DONE 62s
+REPRO_EXIT=0

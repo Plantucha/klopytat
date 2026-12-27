@@ -1,0 +1,506 @@
+{
+ "arm": "T",
+ "runs": {
+  "3": {
+   "clean": {
+    "quietRefused": 0.004180031590169583,
+    "fphBefore": 0.5308110851484678,
+    "fphReadable": 0.5004790231399838,
+    "pvc": 6903,
+    "pvcRefused": 0.027444511097780445,
+    "found": 0.8932348254382153,
+    "foundAfter": 0.8796175575836592,
+    "toldPVC": 6682,
+    "toldShare": 0.967984934086629,
+    "foundTold": 0.9087099670757258,
+    "toldTime": 0.9560280090210039,
+    "arrFphBefore": 43.251752448107894,
+    "arrFphTold": 41.25760089839105,
+    "arrPrecBefore": 0.8660112359550561,
+    "arrPrecTold": 0.874675885911841,
+    "arrStrictFphBefore": 44.566533182903626,
+    "arrStrictFphTold": 42.58543173190248,
+    "arrStrictPrecBefore": 0.8624982515037068,
+    "arrStrictPrecTold": 0.8711621233859398
+   },
+   "em": {
+    "quietRefused": 0.021274744175808425,
+    "fphBefore": 0.9706259842714838,
+    "fphReadable": 0.9865594403102322,
+    "pvc": 6903,
+    "pvcRefused": 0.2134657151721998,
+    "found": 0.44864551644212664,
+    "foundAfter": 0.43184122845139794,
+    "toldPVC": 5384,
+    "toldShare": 0.779950746052441,
+    "foundTold": 0.5536775631500743,
+    "toldTime": 0.8912703623112638,
+    "arrFphBefore": 385.32142982858386,
+    "arrFphTold": 418.64480281167084,
+    "arrPrecBefore": 0.26707485339772336,
+    "arrPrecTold": 0.2658995629292659,
+    "arrStrictFphBefore": 494.58424261678095,
+    "arrStrictFphTold": 533.1489888540854,
+    "arrStrictPrecBefore": 0.22111952020562617,
+    "arrStrictPrecTold": 0.22143812212152728
+   },
+   "ma": {
+    "quietRefused": 0.28264306822942065,
+    "fphBefore": 0.2780439017444355,
+    "fphReadable": 0.36645337780644116,
+    "pvc": 6903,
+    "pvcRefused": 0.6062124248496994,
+    "found": 0.24569027958858466,
+    "foundAfter": 0.21599304650152107,
+    "toldPVC": 2491,
+    "toldShare": 0.36085759814573376,
+    "foundTold": 0.5985547972701726,
+    "toldTime": 0.5596591381552064,
+    "arrFphBefore": 55.538151728440425,
+    "arrFphTold": 86.92234946398963,
+    "arrPrecBefore": 0.5806230742896269,
+    "arrPrecTold": 0.5815132605304212,
+    "arrStrictFphBefore": 59.52783119954472,
+    "arrStrictFphTold": 93.80809010186393,
+    "arrStrictPrecBefore": 0.5636424061149884,
+    "arrStrictPrecTold": 0.5628539071347678
+   },
+   "bw": {
+    "quietRefused": 0.004774354371862526,
+    "fphBefore": 0.17188168471474194,
+    "fphReadable": 0.1422286727920068,
+    "pvc": 6903,
+    "pvcRefused": 0.15757848880877273,
+    "found": 0.6068376068376068,
+    "foundAfter": 0.5909025061567434,
+    "toldPVC": 5819,
+    "toldShare": 0.8429668260176735,
+    "foundTold": 0.7009795497508163,
+    "toldTime": 0.9305495579905659,
+    "arrFphBefore": 97.70180977533806,
+    "arrFphTold": 100.85238480693201,
+    "arrPrecBefore": 0.6603089533417402,
+    "arrPrecTold": 0.6633598959180355,
+    "arrStrictFphBefore": 99.96867311119277,
+    "arrStrictFphTold": 103.09354891375271,
+    "arrStrictPrecBefore": 0.6551454488583046,
+    "arrStrictPrecTold": 0.6584342211460855
+   },
+   "seven": [
+    0.004180031590169583,
+    0.027444511097780445,
+    0.8796175575836592,
+    0.5004790231399838,
+    0.9865594403102322,
+    0.36645337780644116,
+    0.1422286727920068
+   ],
+   "pass": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "noise": {
+    "em": {
+     "foundTold": false,
+     "toldShare": null
+    },
+    "ma": {
+     "foundTold": false,
+     "toldShare": false
+    },
+    "bw": {
+     "foundTold": false,
+     "toldShare": true
+    }
+   },
+   "probeFigures": {
+    "found": 0.8932348254382153,
+    "n": 0.5371984242773409,
+    "em0": 0.3446178570835772,
+    "ma0": 0.060814915955925385,
+    "bw0": 0.2838029411276518,
+    "arrStrict": 46.2359099651142,
+    "arrFph": 43.286612469792885,
+    "precision": 0.8660112359550561,
+    "leaveOneQuietOut": [
+     0.8932348254382153,
+     0.8932348254382153,
+     0.8932348254382153
+    ]
+   },
+   "limit": {
+    "0": 0.3990923076923075,
+    "1": 0.38841538461538494,
+    "2": 0.3578307692307694,
+    "3": 0.34307692307692306,
+    "4": 0.3653846153846154
+   },
+   "binds": [
+    "precision",
+    "precision",
+    "precision",
+    "precision",
+    "precision"
+   ],
+   "eight": [
+    0.004180031590169583,
+    0.027444511097780445,
+    0.8796175575836592,
+    0.5004790231399838,
+    0.9865594403102322,
+    0.36645337780644116,
+    0.1422286727920068,
+    0.874675885911841
+   ],
+   "pass8": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "4": {
+   "clean": {
+    "quietRefused": 0.0037591376762493266,
+    "fphBefore": 0.7936889558886613,
+    "fphReadable": 0.7178588008674516,
+    "pvc": 6903,
+    "pvcRefused": 0.026394721055788842,
+    "found": 0.8723743300014486,
+    "foundAfter": 0.8636824569027959,
+    "toldPVC": 6686,
+    "toldShare": 0.9685643922932059,
+    "foundTold": 0.8917140293149866,
+    "toldTime": 0.9608275944624313,
+    "arrFphBefore": 31.056027701209548,
+    "arrFphTold": 30.24599640262903,
+    "arrPrecBefore": 0.8978678992097808,
+    "arrPrecTold": 0.9029229138270483,
+    "arrStrictFphBefore": 31.690749435248865,
+    "arrStrictFphTold": 30.812224104394314,
+    "arrStrictPrecBefore": 0.8959976194018747,
+    "arrStrictPrecTold": 0.9012849584278155
+   },
+   "em": {
+    "quietRefused": 0.018898484251263125,
+    "fphBefore": 0.8290763615652258,
+    "fphReadable": 0.8244355695196516,
+    "pvc": 6903,
+    "pvcRefused": 0.2235494880546075,
+    "found": 0.3662175865565696,
+    "foundAfter": 0.35274518325365783,
+    "toldPVC": 5302,
+    "toldShare": 0.7680718528176155,
+    "foundTold": 0.45926065635609203,
+    "toldTime": 0.8830829938294071,
+    "arrFphBefore": 220.6111398453805,
+    "arrFphTold": 237.75441678069794,
+    "arrPrecBefore": 0.34189883689477957,
+    "arrPrecTold": 0.3446079818850835,
+    "arrStrictFphBefore": 295.10026906156634,
+    "arrStrictFphTold": 311.3756289732094,
+    "arrStrictPrecBefore": 0.2797388513887352,
+    "arrStrictPrecTold": 0.28647058823529414
+   },
+   "ma": {
+    "quietRefused": 0.24231019896391054,
+    "fphBefore": 0.2780439017444355,
+    "fphReadable": 0.326930413207651,
+    "pvc": 6903,
+    "pvcRefused": 0.6020374081496326,
+    "found": 0.21729682746631898,
+    "foundAfter": 0.1981747066492829,
+    "toldPVC": 2527,
+    "toldShare": 0.3660727220049254,
+    "foundTold": 0.5413533834586466,
+    "toldTime": 0.5814985584034691,
+    "arrFphBefore": 27.610395430710383,
+    "arrFphTold": 41.94584688354952,
+    "arrPrecBefore": 0.7112375533428165,
+    "arrPrecTold": 0.7177334732423925,
+    "arrStrictFphBefore": 29.559897899545437,
+    "arrStrictFphTold": 44.98653095131612,
+    "arrStrictPrecBefore": 0.6970260223048327,
+    "arrStrictPrecTold": 0.7033419023136247
+   },
+   "bw": {
+    "quietRefused": 0.004217728922258361,
+    "fphBefore": 0.28309924541251613,
+    "fphReadable": 0.23353077824936955,
+    "pvc": 6903,
+    "pvcRefused": 0.15742827099293977,
+    "found": 0.5523685354193829,
+    "foundAfter": 0.5400550485296248,
+    "toldPVC": 5808,
+    "toldShare": 0.8413733159495871,
+    "foundTold": 0.6418732782369146,
+    "toldTime": 0.9361423457257141,
+    "arrFphBefore": 48.73756172087629,
+    "arrFphTold": 49.64063274906839,
+    "arrPrecBefore": 0.7800736497545008,
+    "arrPrecTold": 0.7843467283820745,
+    "arrStrictFphBefore": 50.143016989106215,
+    "arrStrictFphTold": 50.99666954611611,
+    "arrStrictPrecBefore": 0.7751575523480382,
+    "arrStrictPrecTold": 0.7797531897092659
+   },
+   "seven": [
+    0.0037591376762493266,
+    0.026394721055788842,
+    0.8636824569027959,
+    0.7178588008674516,
+    0.8244355695196516,
+    0.326930413207651,
+    0.23353077824936955
+   ],
+   "pass": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "noise": {
+    "em": {
+     "foundTold": false,
+     "toldShare": null
+    },
+    "ma": {
+     "foundTold": false,
+     "toldShare": false
+    },
+    "bw": {
+     "foundTold": false,
+     "toldShare": true
+    }
+   },
+   "probeFigures": {
+    "found": 0.8723743300014486,
+    "n": 0.8159334557419989,
+    "em0": 0.35475367640956473,
+    "ma0": 0.12162983191185077,
+    "bw0": 0.3648894957355523,
+    "arrStrict": 32.260777218053185,
+    "arrFph": 31.08105821992466,
+    "precision": 0.8978678992097808,
+    "leaveOneQuietOut": [
+     0.8688975807619875,
+     0.8704910908300739,
+     0.8885991597856004
+    ]
+   },
+   "limit": {
+    "0": 0.4352461538461536,
+    "1": 0.380746153846154,
+    "2": 0.4462923076923079,
+    "3": 0.35769230769230764,
+    "4": 0.3684615384615385
+   },
+   "binds": [
+    "clean",
+    "precision",
+    "clean",
+    "precision",
+    "precision"
+   ],
+   "eight": [
+    0.0037591376762493266,
+    0.026394721055788842,
+    0.8636824569027959,
+    0.7178588008674516,
+    0.8244355695196516,
+    0.326930413207651,
+    0.23353077824936955,
+    0.9029229138270483
+   ],
+   "pass8": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "5": {
+   "clean": {
+    "quietRefused": 0.004648333884503935,
+    "fphBefore": 0.3235419947571613,
+    "fphReadable": 0.30332062008483873,
+    "pvc": 6903,
+    "pvcRefused": 0.02504499100179964,
+    "found": 0.8861364624076489,
+    "foundAfter": 0.8752716210343329,
+    "toldPVC": 6698,
+    "toldShare": 0.9703027669129364,
+    "foundTold": 0.9020603165123917,
+    "toldTime": 0.9540883906840949,
+    "arrFphBefore": 47.28676918592928,
+    "arrFphTold": 46.093369487547335,
+    "arrPrecBefore": 0.8543296089385475,
+    "arrPrecTold": 0.8616657159155733,
+    "arrStrictFphBefore": 48.14817725355407,
+    "arrStrictFphTold": 46.853672489403785,
+    "arrStrictPrecBefore": 0.8520685332218972,
+    "arrStrictPrecTold": 0.8597040409789414
+   },
+   "em": {
+    "quietRefused": 0.02116622045672105,
+    "fphBefore": 0.556087803488871,
+    "fphReadable": 0.5681126000252463,
+    "pvc": 6903,
+    "pvcRefused": 0.22587651256593236,
+    "found": 0.4311169056931769,
+    "foundAfter": 0.4106910039113429,
+    "toldPVC": 5292,
+    "toldShare": 0.7666232073011734,
+    "foundTold": 0.5357142857142857,
+    "toldTime": 0.875689847248606,
+    "arrFphBefore": 251.53115574643877,
+    "arrFphTold": 272.22349231006336,
+    "arrPrecBefore": 0.34913186297512905,
+    "arrPrecTold": 0.3503027307549734,
+    "arrStrictFphBefore": 338.714719643411,
+    "arrStrictFphTold": 360.1343880769876,
+    "arrStrictPrecBefore": 0.28486646884273,
+    "arrStrictPrecTold": 0.28955162904708404
+   },
+   "ma": {
+    "quietRefused": 0.27627557422429266,
+    "fphBefore": 0.37409543143796775,
+    "fphReadable": 0.48896243399047,
+    "pvc": 6903,
+    "pvcRefused": 0.6152304609218436,
+    "found": 0.2459800086918731,
+    "foundAfter": 0.21831087932782847,
+    "toldPVC": 2438,
+    "toldShare": 0.3531797769085905,
+    "foundTold": 0.618129614438064,
+    "toldTime": 0.5607416114155648,
+    "arrFphBefore": 40.35016737821386,
+    "arrFphTold": 61.20521503335625,
+    "arrPrecBefore": 0.6561051004636785,
+    "arrPrecTold": 0.6656360424028268,
+    "arrStrictFphBefore": 42.57169344735148,
+    "arrStrictFphTold": 64.84356995607888,
+    "arrStrictPrecBefore": 0.6439135381114903,
+    "arrStrictPrecTold": 0.6526634906886097
+   },
+   "bw": {
+    "quietRefused": 0.0051530892138612365,
+    "fphBefore": 0.18704771571898388,
+    "fphReadable": 0.1778535234561919,
+    "pvc": 6903,
+    "pvcRefused": 0.16373741925792398,
+    "found": 0.6161089381428364,
+    "foundAfter": 0.6017673475300594,
+    "toldPVC": 5764,
+    "toldShare": 0.8349992756772417,
+    "foundTold": 0.7206800832755031,
+    "toldTime": 0.926985195862312,
+    "arrFphBefore": 76.52930621845506,
+    "arrFphTold": 79.03580698143809,
+    "arrPrecBefore": 0.7158727486955058,
+    "arrPrecTold": 0.7199306759098787,
+    "arrStrictFphBefore": 78.20678508698754,
+    "arrStrictFphTold": 80.69868905901785,
+    "arrStrictPrecBefore": 0.7114419538307126,
+    "arrStrictPrecTold": 0.7157133011716058
+   },
+   "seven": [
+    0.004648333884503935,
+    0.02504499100179964,
+    0.8752716210343329,
+    0.30332062008483873,
+    0.5681126000252463,
+    0.48896243399047,
+    0.1778535234561919
+   ],
+   "pass": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "noise": {
+    "em": {
+     "foundTold": false,
+     "toldShare": null
+    },
+    "ma": {
+     "foundTold": false,
+     "toldShare": false
+    },
+    "bw": {
+     "foundTold": false,
+     "toldShare": true
+    }
+   },
+   "probeFigures": {
+    "found": 0.8861364624076489,
+    "n": 0.3344820377575896,
+    "em0": 0.09122237393388807,
+    "ma0": 0.07095073528191295,
+    "bw0": 0.1419014705638259,
+    "arrStrict": 48.68609557661191,
+    "arrFph": 47.32488134800207,
+    "precision": 0.8543296089385475,
+    "leaveOneQuietOut": [
+     0.8858467333043604,
+     0.8858467333043604,
+     0.8862813269592931
+    ]
+   },
+   "limit": {
+    "0": 0.3644769230769228,
+    "1": 0.4022846153846155,
+    "2": 0.38923076923076927,
+    "3": 0.3515384615384616,
+    "4": 0.3748769230769232
+   },
+   "binds": [
+    "precision",
+    "precision",
+    "precision",
+    "em",
+    "precision"
+   ],
+   "eight": [
+    0.004648333884503935,
+    0.02504499100179964,
+    0.8752716210343329,
+    0.30332062008483873,
+    0.5681126000252463,
+    0.48896243399047,
+    0.1778535234561919,
+    0.8616657159155733
+   ],
+   "pass8": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  }
+ }
+}

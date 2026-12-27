@@ -1,0 +1,51 @@
+records 212 beats 4740898 1s
+0 merged {"clean": 0.0991, "em": 0.0229, "ma": 0.06, "bw": 0.0723, "fph clean": 7.1938, "fph em": 6.1979, "fph ma": 4.5245, "fph bw": 3.5539, "found": 0.0636} 6s
+0 only S {"clean": 0.0014, "em": 0.0023, "ma": 0.0072, "bw": 0.0019, "fph clean": 1.734, "fph em": 1.7138, "fph ma": 3.0029, "fph bw": 1.7441, "found": 0.0032} 7s
+0 only A {"clean": 0.0, "em": 0.0, "ma": 0.0019, "bw": 0.0001, "fph clean": 0.0152, "fph em": 0.0303, "fph ma": 1.9564, "fph bw": 0.0152, "found": 0.0005} 8s
+0 only R {"clean": 0.0052, "em": 0.0, "ma": 0.0, "bw": 0.0, "fph clean": 3.0838, "fph em": 7.1584, "fph ma": 1.6733, "fph bw": 2.5428, "found": 0.0013} 9s
+0 only H {"clean": 0.0, "em": 0.0, "ma": 0.0, "bw": 0.0, "fph clean": 0.1213, "fph em": 0.0859, "fph ma": 3.4427, "fph bw": 0.1062, "found": 0.0} 11s
+0 only N {"clean": 0.0394, "em": 0.0013, "ma": 0.0077, "bw": 0.0138, "fph clean": 1.0363, "fph em": 1.5419, "fph ma": 0.3134, "fph bw": 0.1769, "found": 0.0155} 11s
+0 without S {"clean": 0.1159, "em": 0.0209, "ma": 0.0595, "bw": 0.0732, "fph clean": 5.9299, "fph em": 5.3991, "fph ma": 3.6601, "fph bw": 2.1586, "found": 0.0674} 16s
+0 without A {"clean": 0.0653, "em": 0.0239, "ma": 0.0378, "bw": 0.0571, "fph clean": 7.7852, "fph em": 8.7609, "fph ma": 5.0553, "fph bw": 4.6004, "found": 0.046} 19s
+0 without R {"clean": 0.08, "em": 0.011, "ma": 0.0385, "bw": 0.0381, "fph clean": 3.5691, "fph em": 1.8048, "fph ma": 2.7602, "fph bw": 1.2891, "found": 0.0419} 22s
+0 without H {"clean": 0.1055, "em": 0.0151, "ma": 0.0423, "bw": 0.0508, "fph clean": 4.3223, "fph em": 4.7722, "fph ma": 1.9969, "fph bw": 1.5368, "found": 0.0534} 24s
+0 without N {"clean": 0.0009, "em": 0.0004, "ma": 0.0042, "bw": 0.0009, "fph clean": 3.2354, "fph em": 2.8563, "fph ma": 3.4275, "fph bw": 2.8563, "found": 0.0016} 28s
+0 U for N {"clean": 0.4542, "em": 0.1198, "ma": 0.084, "bw": 0.1735, "fph clean": 5.4193, "fph em": 5.1261, "fph ma": 3.5337, "fph bw": 3.9583, "found": 0.2079} 31s
+1 merged {"clean": 0.1347, "em": 0.02, "ma": 0.074, "bw": 0.08, "fph clean": 3.1141, "fph em": 4.5397, "fph ma": 3.9381, "fph bw": 1.4964, "found": 0.0772} 35s
+1 only S {"clean": 0.0014, "em": 0.0023, "ma": 0.0074, "bw": 0.0019, "fph clean": 1.734, "fph em": 1.7138, "fph ma": 2.9928, "fph bw": 1.739, "found": 0.0033} 36s
+1 only A {"clean": 0.0, "em": 0.0, "ma": 0.0019, "bw": 0.0001, "fph clean": 0.0152, "fph em": 0.0303, "fph ma": 2.0221, "fph bw": 0.0152, "found": 0.0005} 37s
+1 only R {"clean": 0.0054, "em": 0.0, "ma": 0.0, "bw": 0.0, "fph clean": 3.1293, "fph em": 7.7397, "fph ma": 1.6885, "fph bw": 2.6743, "found": 0.0013} 38s
+1 only H {"clean": 0.0, "em": 0.0, "ma": 0.0, "bw": 0.0, "fph clean": 0.1163, "fph em": 0.0859, "fph ma": 3.4983, "fph bw": 0.1062, "found": 0.0} 40s
+1 only N {"clean": 0.0769, "em": 0.0035, "ma": 0.0297, "bw": 0.0161, "fph clean": 0.3792, "fph em": 1.8755, "fph ma": 0.6976, "fph bw": 0.091, "found": 0.0315} 40s
+1 without S {"clean": 0.1452, "em": 0.0161, "ma": 0.0745, "bw": 0.0797, "fph clean": 1.4104, "fph em": 2.376, "fph ma": 2.5984, "fph bw": 0.3792, "found": 0.0788} 43s
+1 without A {"clean": 0.094, "em": 0.0116, "ma": 0.0435, "bw": 0.0387, "fph clean": 3.3921, "fph em": 5.0655, "fph ma": 3.7308, "fph bw": 1.921, "found": 0.0469} 46s
+1 without R {"clean": 0.1171, "em": 0.008, "ma": 0.0575, "bw": 0.0522, "fph clean": 1.097, "fph em": 1.4812, "fph ma": 2.5732, "fph bw": 0.3488, "found": 0.0587} 49s
+1 without H {"clean": 0.1649, "em": 0.0209, "ma": 0.0642, "bw": 0.0761, "fph clean": 1.3447, "fph em": 2.4518, "fph ma": 1.3548, "fph bw": 0.3185, "found": 0.0815} 51s
+1 without N {"clean": 0.0009, "em": 0.0004, "ma": 0.0042, "bw": 0.001, "fph clean": 3.0484, "fph em": 2.6692, "fph ma": 3.3264, "fph bw": 2.6439, "found": 0.0016} 54s
+1 U for N {"clean": 0.4565, "em": 0.132, "ma": 0.1039, "bw": 0.1961, "fph clean": 4.6863, "fph em": 4.6004, "fph ma": 4.0645, "fph bw": 3.8421, "found": 0.2221} 57s
+2 merged {"clean": 0.1185, "em": 0.0185, "ma": 0.0382, "bw": 0.0537, "fph clean": 8.129, "fph em": 6.3546, "fph ma": 4.6358, "fph bw": 5.7075, "found": 0.0573} 63s
+2 only S {"clean": 0.0019, "em": 0.0023, "ma": 0.0072, "bw": 0.002, "fph clean": 1.739, "fph em": 1.7138, "fph ma": 3.0585, "fph bw": 1.7441, "found": 0.0034} 64s
+2 only A {"clean": 0.0, "em": 0.0, "ma": 0.0019, "bw": 0.0001, "fph clean": 0.0152, "fph em": 0.0303, "fph ma": 2.0474, "fph bw": 0.0152, "found": 0.0005} 64s
+2 only R {"clean": 0.0052, "em": 0.0, "ma": 0.0, "bw": 0.0, "fph clean": 3.0686, "fph em": 7.1988, "fph ma": 1.6733, "fph bw": 2.5378, "found": 0.0013} 65s
+2 only H {"clean": 0.0, "em": 0.0, "ma": 0.0, "bw": 0.0, "fph clean": 0.1213, "fph em": 0.091, "fph ma": 3.4781, "fph bw": 0.1062, "found": 0.0} 67s
+2 only N {"clean": 0.0522, "em": 0.0119, "ma": 0.0084, "bw": 0.0272, "fph clean": 6.1321, "fph em": 4.3931, "fph ma": 0.5561, "fph bw": 1.8199, "found": 0.0249} 67s
+2 without S {"clean": 0.1275, "em": 0.0188, "ma": 0.0461, "bw": 0.053, "fph clean": 7.2949, "fph em": 5.4395, "fph ma": 3.928, "fph bw": 4.2617, "found": 0.0614} 70s
+2 without A {"clean": 0.0962, "em": 0.0149, "ma": 0.0198, "bw": 0.0359, "fph clean": 8.2908, "fph em": 7.6487, "fph ma": 4.5498, "fph bw": 6.299, "found": 0.0417} 73s
+2 without R {"clean": 0.0778, "em": 0.0117, "ma": 0.0278, "bw": 0.0345, "fph clean": 5.2373, "fph em": 1.9463, "fph ma": 2.9776, "fph bw": 2.6389, "found": 0.038} 76s
+2 without H {"clean": 0.0756, "em": 0.0126, "ma": 0.0261, "bw": 0.0326, "fph clean": 6.4253, "fph em": 5.5862, "fph ma": 1.6986, "fph bw": 3.377, "found": 0.0367} 78s
+2 without N {"clean": 0.0009, "em": 0.0004, "ma": 0.0042, "bw": 0.0013, "fph clean": 3.1495, "fph em": 2.74, "fph ma": 3.4528, "fph bw": 2.7198, "found": 0.0017} 81s
+2 U for N {"clean": 0.3698, "em": 0.133, "ma": 0.0832, "bw": 0.1863, "fph clean": 4.6661, "fph em": 4.383, "fph ma": 2.2901, "fph bw": 3.1545, "found": 0.1931} 85s
+merged {"found": [0.0636, 0.0772, 0.0573], "loss": [0.0, 0.0, 0.0], "meanLoss": 0.0, "earns": null}
+only S {"found": [0.0032, 0.0033, 0.0034], "loss": [0.0603, 0.0739, 0.0539], "meanLoss": 0.0627, "earns": null}
+only A {"found": [0.0005, 0.0005, 0.0005], "loss": [0.0631, 0.0767, 0.0568], "meanLoss": 0.0655, "earns": null}
+only R {"found": [0.0013, 0.0013, 0.0013], "loss": [0.0623, 0.0758, 0.056], "meanLoss": 0.0647, "earns": null}
+only H {"found": [0.0, 0.0, 0.0], "loss": [0.0636, 0.0772, 0.0573], "meanLoss": 0.066, "earns": null}
+only N {"found": [0.0155, 0.0315, 0.0249], "loss": [0.048, 0.0456, 0.0323], "meanLoss": 0.042, "earns": null}
+without S {"found": [0.0674, 0.0788, 0.0614], "loss": [-0.0038, -0.0017, -0.0041], "meanLoss": -0.0032, "earns": false}
+without A {"found": [0.046, 0.0469, 0.0417], "loss": [0.0175, 0.0302, 0.0155], "meanLoss": 0.0211, "earns": true}
+without R {"found": [0.0419, 0.0587, 0.038], "loss": [0.0217, 0.0185, 0.0193], "meanLoss": 0.0198, "earns": true}
+without H {"found": [0.0534, 0.0815, 0.0367], "loss": [0.0101, -0.0043, 0.0205], "meanLoss": 0.0088, "earns": false}
+without N {"found": [0.0016, 0.0016, 0.0017], "loss": [0.062, 0.0755, 0.0556], "meanLoss": 0.0644, "earns": true}
+U for N {"found": [0.2079, 0.2221, 0.1931], "loss": [-0.1443, -0.1449, -0.1358], "meanLoss": -0.1417, "earns": false}
+DONE 85s
+EXIT=0

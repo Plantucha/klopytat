@@ -1,0 +1,6 @@
+records 53 labels and hours equal on 53 | fold scores compared 3399615 largest difference 0.25609660148620605 calls that differ 0
+run 3 program [np.float64(0.00418), 0.02744, 0.87962, np.float64(0.50048), 0.87468] stored [0.00418, 0.02744, 0.87962, 0.50048, 0.87468]
+run 4 program [np.float64(0.00376), 0.02639, 0.86368, np.float64(0.71786), 0.90292] stored [0.00376, 0.02639, 0.86368, 0.71786, 0.90292]
+run 5 program [np.float64(0.00465), 0.02504, 0.87527, np.float64(0.30332), 0.86167] stored [0.00465, 0.02504, 0.87527, 0.30332, 0.86167]
+WFDB signal: rate 360.0 largest difference in microvolt 1.0 | labels equal True
+EXIT=0

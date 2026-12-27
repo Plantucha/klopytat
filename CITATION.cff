@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this program, its nets or its code, please cite Klopytat with the metadata below, and cite the sets that ATTRIBUTION.md lists."
+title: "Klopytat: early wide heartbeats from one ECG lead. Open-data fit, no blind test"
+abstract: >-
+  Klopytat marks premature ventricular beats in a finished one-lead ECG and
+  refuses the beats that it cannot read. The nets were fitted on openly
+  licensed MIT-BIH recordings only. Each plan was fixed and time-stamped before
+  its scores. No blind test ran, and the program met its limits only on the
+  records that built it. It failed a second line about beats inside noise. The
+  repository holds the frozen program, the stamped plans, the results and the
+  study code. Code under Apache-2.0; nets, texts and results under CC BY 4.0.
+  Not a medical device.
+type: software
+authors:
+  - family-names: Planicka
+    given-names: Michal
+    orcid: "https://orcid.org/0009-0008-3501-3596"
+version: 0.1.0
+date-released: "2026-12-27"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/Plantucha/klopytat"
+keywords:
+  - electrocardiogram
+  - premature ventricular contraction
+  - open data
+  - pre-registration
+references:
+  - type: software
+    title: "Tepna"
+    authors:
+      - family-names: Planicka
+        given-names: Michal
+        orcid: "https://orcid.org/0009-0008-3501-3596"
+    doi: 10.5281/zenodo.22068939
+    repository-code: "https://github.com/Plantucha/Tepna"
+    url: "https://tepna.net"
+    year: 2026
+    notes: "The beat detector of Klopytat is the detector of Tepna, copied at commit f95aa3e1f."

@@ -1,0 +1,19 @@
+{
+ "pass": [
+  "base",
+  "T"
+ ],
+ "final": "T",
+ "A": {
+  "split": "mirror",
+  "merge": "net",
+  "geo": "rec",
+  "rows": "triple",
+  "logit": "raw",
+  "mixed": false
+ },
+ "meanFoundNew": {
+  "base": 0.863585880535033,
+  "T": 0.8728572118402628
+ }
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.edf
+*.dat
+*.atr
+*.i16
+.env

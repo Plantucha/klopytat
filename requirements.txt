@@ -1,0 +1,5 @@
+# The versions that made and tested the frozen program. The processor (CPU) build of torch is enough.
+torch==2.13.0
+numpy==2.5.4
+scipy==1.18.1
+# The beat detector needs Node 22. A check of the Bitcoin proofs needs opentimestamps-client.
