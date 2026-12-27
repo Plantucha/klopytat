@@ -21,6 +21,14 @@ date-released: "2026-12-27"
 license:
   - Apache-2.0
   - CC-BY-4.0
+doi: 10.5281/zenodo.25683939
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25683939
+    description: "All versions of Klopytat on Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.25683940
+    description: "Version 0.1.3 on Zenodo"
 repository-code: "https://github.com/Plantucha/klopytat"
 keywords:
   - electrocardiogram
