@@ -46,6 +46,9 @@ A byproduct project of **[Tepna](https://tepna.net)**  ·  [github.com/Plantucha
 - **It reads a finished recording only.** The template of the normal beat comes from the full record.
 - **The nets learned from the clinic recorders of the MIT-BIH sets.** The only test on another recorder is plan 17, and it
   failed. No figure here is about a chest strap or a watch.
+- **The file reader has faults.** It takes an empty sample as signal, and it does not check the length, the gain or the unit.
+  The test files of plan 17 have none of these conditions. We did not check three older sets. See
+  [the page on what did not work](WHAT-DID-NOT-WORK.md#faults-in-the-file-readers).
 - **It knows one type.** It does not name atrial early beats, paced beats or a rhythm.
 - **Later plans did not repair it.** Plans 17 to 27 used Icentia11k, which has a non-commercial licence. None passed. The page above gives
   their pooled results. No net, setting, signal or label from that set is here.

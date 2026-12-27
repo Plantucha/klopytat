@@ -154,3 +154,37 @@ and it has not run.
 
 - Tan S, Ortiz-Gagné S, Beaudoin-Gagnon N, et al. Icentia11k Single Lead Continuous Raw Electrocardiogram Dataset, version 1.0.
   PhysioNet, 2022. doi:10.13026/kk0v-r952
+
+## Faults in the file readers
+
+After version 0.1.2 we found faults in the code that reads the signal files. The table names the plans whose readers we
+checked for them. "Old records" are the MIT-BIH records of plans 1 to 16.
+
+| fault | plan 15 | plan 25 | plan 27 |
+|---|---|---|---|
+| An empty sample (a "null" mark in the file) becomes a large false signal | yes | yes | yes |
+| A signal file that is too short passes with no message | yes | old records only | no |
+| The program that converts the blind sets does not check the record names | yes | no | no |
+| A gain of 0 in the header becomes 200 with no message | yes | old records only | no |
+| The unit in the header has no check | yes | yes | yes |
+
+The reader of plans 25 and 27 has one more fault: a gain of 0 gives infinite values with no message.
+
+Then we counted these conditions in the files. The count opened no label and no result.
+
+| files | what the count found |
+|---|---|
+| Icentia11k, the 1,000 new people of plan 17 and the 1,500 of plans 21 to 27 | none of these conditions |
+| Icentia11k, 4,400 of the 5,000 people that plan 17 trained on; the other 600 were not counted | one empty sample, 4 ms long, in one file |
+| MIT-BIH Normal Sinus Rhythm, the nine records that we used | a gain of 0 and no unit in each file |
+| MIT-BIH Noise Stress Test, the first 7.5 minutes of its three noise records | a gain of 0 and no unit in each file |
+| MIT-BIH Arrhythmia, INCART, MIT-BIH Supraventricular Arrhythmia | **no answer: we did not count them** |
+
+- **The failed test on new people stands.** No file of its test part has one of these conditions.
+- **A gain of 0 means "not calibrated".** The format says that a reader may then assume 200 units per millivolt, and
+  millivolts when no unit stands there. Our reader does both. So the values follow the format, but nobody knows the true
+  size of these signals.
+- **The nets also learned from the MIT-BIH Arrhythmia records.** We cannot say that their files are free of these conditions.
+- **The frozen program keeps its faults.** Its hash is a part of the study, so we do not change it. If you use
+  `convert.py` on your own files, check the empty samples, the length, the gain and the unit first.
+- A later version needs a reader that stops at each of these conditions.
