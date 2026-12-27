@@ -9,7 +9,7 @@
 # Klopytat — early wide heartbeats from one ECG lead
 
 **A small program that marks premature ventricular beats (PVCs) in a finished one-lead ECG, and refuses the beats
-that it cannot read. Fitted on open recordings only. No blind test ran.**
+that it cannot read. Fitted on open recordings only. It met its limits there, and it failed on new people.**
 
 *"Klopýtat" is Czech for "to stumble".* Klopytat is a study, and the name of its program.
 
@@ -17,6 +17,7 @@ that it cannot read. Fitted on open recordings only. No blind test ran.**
 [![Nets, texts and results: CC BY 4.0](https://img.shields.io/badge/nets_·_texts_·_results-CC_BY_4.0-2a6fdb?style=for-the-badge)](LICENSE-CC-BY-4.0.txt)
 [![Not a medical device](https://img.shields.io/badge/not_a-medical_device-b3261e?style=for-the-badge)](model-cards/klopytat.md)
 
+[![New people: failed](https://img.shields.io/badge/new_people-failed-b3261e)](WHAT-DID-NOT-WORK.md)
 [![No blind test](https://img.shields.io/badge/blind_test-none_ran-b3261e)](#the-limits-first)
 [![Fitted on open recordings](https://img.shields.io/badge/fitted_on-open_recordings-1f8a5b)](ATTRIBUTION.md)
 [![Fixed before any score](https://img.shields.io/badge/pre--stated-time--stamped_texts-8a5cf6)](pre-statements/)
@@ -31,7 +32,10 @@ A byproduct project of **[Tepna](https://tepna.net)**  ·  [github.com/Plantucha
 
 ## The limits first
 
-- **No blind test ran.** The rules of a blind test on two other public sets are in plan 15. Nobody has run it.
+- **The program failed on new people.** On 1,000 people of another set (Icentia11k), run 3 found 0.76 of the PVCs, with 114
+  false calls per hour in people who have none. The limit is 1.5. Runs 4 and 5 failed too. The table is in
+  [`WHAT-DID-NOT-WORK.md`](WHAT-DID-NOT-WORK.md).
+- **The blind test of plan 15 did not run.** Its rules name two other public sets. Both are still closed.
 - **The program met its limits only on the records that built it.** The nets that scored a record did not
   train on it. But many plans used the same records, and their results led to the choices of this plan. So each
   figure below is too good.
@@ -40,10 +44,11 @@ A byproduct project of **[Tepna](https://tepna.net)**  ·  [github.com/Plantucha
 - **The program for a new record has no figure of its own.** It takes the mean of five callers. The figures below
   test each of the five on the records that it did not see. They do not test the mean.
 - **It reads a finished recording only.** The template of the normal beat comes from the full record.
-- **The recordings come from clinic recorders of the MIT-BIH sets.** No figure here is about a chest strap or a watch.
+- **The nets learned from the clinic recorders of the MIT-BIH sets.** The only test on another recorder is plan 17, and it
+  failed. No figure here is about a chest strap or a watch.
 - **It knows one type.** It does not name atrial early beats, paced beats or a rhythm.
-- **Later work did not pass.** Later work used a set with a non-commercial licence. It did not pass its own limits.
-  That work is not in this repository, and nothing here comes from it.
+- **Later plans did not repair it.** Plans 17 to 27 used Icentia11k, which has a non-commercial licence. None passed. The page above gives
+  their pooled results. No net, setting, signal or label from that set is here.
 
 ## What the release is
 
@@ -85,7 +90,7 @@ On the arrhythmia records the false calls are 41, 30 and 46 per hour. The full r
 
 1. The beat detector of Tepna finds the beats at 130 Hz.
 2. Ten small nets read eight seconds of signal around each beat.
-3. Eighteen measures compare the beat with the normal beat of the record: its shape, its size and its place in time.
+3. Eighteen measures compare the beat with the normal beat of the record in shape, size and time.
 4. A small net joins the two. A score above 0 is a PVC call.
 5. The program refuses a beat if the normal beats and the calls around it explain too little of the time.
 
@@ -117,7 +122,7 @@ The last check shows that the program runs and gives the same answer. It says no
 
 | folder | what it holds | licence |
 |---|---|---|
-| [`WHAT-DID-NOT-WORK.md`](WHAT-DID-NOT-WORK.md) | plans 1 to 14: each idea, its result and why it stopped | CC BY 4.0 |
+| [`WHAT-DID-NOT-WORK.md`](WHAT-DID-NOT-WORK.md) | each plan that did not pass: its idea, its result and why it stopped | CC BY 4.0 |
 | [`frozen/plan-15/`](frozen/plan-15/) | the program as it was frozen: code and beat detector | Apache-2.0 |
 | `frozen/plan-15/engine/tools/` | two build files of Tepna; `beats.mjs` reads both to load the detector, so the program needs them | Apache-2.0 |
 | `frozen/plan-15/runs/` | the nets, the merges and the refusal limits | CC BY 4.0 |

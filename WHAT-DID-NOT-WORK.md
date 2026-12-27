@@ -1,20 +1,23 @@
 <!--
-  WHAT-DID-NOT-WORK.md — Klopytat: plans 1 to 14, and why each one stopped
+  WHAT-DID-NOT-WORK.md — Klopytat: each plan that did not pass, and why it stopped
   Copyright 2026 Michal Planicka
   SPDX-License-Identifier: CC-BY-4.0
 -->
 
 # What did not work
 
-Klopytat needed fifteen plans. Fourteen of them did not pass. This page lists each one: the idea, the result and the
-reason that it stopped. A failed idea can save the next group some time.
+Klopytat has 27 plans up to now. One passed: plan 15, on the records that built it. This page lists the others: the
+idea, the result and the reason that each one stopped. A failed idea can save the next group some time.
+
+**The most important failure is the released program itself.** On 1,000 new people it did not meet its limits. See
+[plan 17](#plans-17-to-27-new-people).
 
 ## Read this first
 
-- **All figures here are development figures.** The plans used the same recordings again and again: `mitdb` without the paced
+- **The figures of plans 1 to 16 are development figures.** The plans used the same recordings again and again: `mitdb` without the paced
   records, the first nine records of `nsrdb`, and the first half of the noise records of `nstdb`. Each figure is
   probably too good.
-- **No blind test ran**, for these plans or for plan 15.
+- **The blind test of plan 15 did not run.** Its two test sets are still closed.
 - **You cannot check plans 1 to 11 from this repository.** Their texts and code are not here. The figures come from the
   result notes of the study. Plans 12 to 14 are here in full, in [`pre-statements/`](pre-statements/) and
   [`results/`](results/).
@@ -89,7 +92,65 @@ So this repository gives no fixed formula.
 5. **A mistake of mine:** `nsrdb` runs on for hours after the electrodes come off. Plans 1 and 2 counted that time as
    signal. So their rates in electrode noise above are rough, and nobody counted them again. Later plans leave that time out.
 
-## Work after plan 15
+## Plan 16: the mean of several runs
 
-Later plans used a set with a licence that forbids commercial use. They did not pass their limits. Their nets and figures
-are not in this repository, and this page gives no figure from them.
+Plan 16 took the mean of three trained runs of plan 15, on the same old records. The found share rose by 0.009 and by
+0.006 in two groups of three. The plan asked for 0.010. The mean makes the caller steadier, but not clearly better.
+
+## Plans 17 to 27: new people
+
+These plans used Icentia11k: people with a one-lead recorder on the chest, 70 minutes from each. The program never saw
+these people before plan 17. "False per hour" counts only the people who have no PVC label.
+
+**What this repository holds from them:** the pooled results below, and nothing else. The licence of the set (CC BY-NC-SA 4.0) forbids
+commercial use. So no net, no setting, no signal and no label from it is here. You cannot check these figures from this
+repository.
+
+### Plan 17: the released program on 1,000 new people
+
+The program ran as it is: the same nets and the same thresholds. The study fixed and time-stamped the limits before the scores.
+
+| limit | run 3 (the release) | run 4 | run 5 |
+|---|---|---|---|
+| found, at least 0.80 | 0.76 | 0.74 | 0.75 |
+| precision, at least 0.80 | 0.31 | 0.41 | 0.36 |
+| false per hour, at most 1.5 | 114 | 90 | 84 |
+| refused PVCs, at most 5 % | 4.8 | 4.7 | 4.6 |
+| refused clean beats, at most 2 % | 2.1 | 1.9 | 2.1 |
+
+**Each run failed.** On the old records the same program found 0.86 to 0.88, with 0.3 to 0.7 false per hour. The new set
+differs in its people, its lead, its recorder and its labels. The test cannot tell which one is the cause.
+
+The false calls were not spread evenly. More than half of the people with no PVC label stayed under the limit of 1.5 per hour.
+
+### The attempts to repair it
+
+After plan 17, each plan read people that an earlier plan had read. So these are development figures again.
+
+| plan | the idea | the result | why it stopped |
+|---|---|---|---|
+| 17 | Train again with 50, 500 and 5,000 more people | with 5,000: found 0.76 to 0.79, false per hour 35 to 58 | More people cut the false calls by about half or more. The found share rose by 0.01 or more in two runs only; the plan asked for three. An old-record limit failed too. |
+| 18 | One caller that finds more, one that rejects more, each the mean of three runs | finder: found 0.79 with 70 false per hour; rejector: 0.69 with 22 | No caller came near 1.5 false per hour. The finder also broke that limit on the old records. |
+| 19 | Remove calls on T waves, and filter calls by their context | no filter passed | Each filter took too many real PVCs from some people. |
+| 20 | The T wave filters again, with a guard for each person | false calls 11 % lower | The plan asked for 15 %. |
+| 21 | Sort the calls of a person into groups by shape, and remove bad groups | false calls 51 % lower | It lost 0.037 of the PVCs; the limit was 0.005. It hurt 11 of 81 people; the limit was 2. |
+| 22 | Plan 21, with a vote of the rejector | false calls 59 % lower | It lost 0.041 of the PVCs, and it hurt 14 of 81 people. |
+| 23 | Plan 21, with a veto from the shape of the group | false calls 37 % lower | It lost only 0.0035 of the PVCs, but it hurt 3 of 81 people. It also failed two other limits. |
+| 24 | A guard that removes calls near the usual beat of a person | never ran | A perfect guard could remove about a quarter of the false calls that we measured. That is far too few. |
+| 25 | New nets that compare each beat with the other beats of its record, and a second beat finder | found 0.80, precision 0.32, 67 false per hour | The false calls fell by 5 %; the plan asked for 50 %. The second finder brought back 30 of 918 lost PVCs. |
+| 27 | Show a person one strip for each group of similar calls | the best setting inside the strip limit: found 0.749, precision 0.91 | The limit was 0.75. A program played the person and never erred, so a real person would do worse. Settings that found more needed too many strips. |
+
+In this table, a plan "hurts" a person if it removes more of that person's found PVCs than the plan allows. Plan 26 asks another question,
+and it has not run.
+
+### What these plans show
+
+1. **A pass on the old records said little about new people.** The false rate rose more than a hundred times.
+2. **A few people make most of the false calls.** One pooled figure hides this.
+3. **No step after the caller closed the gap.** The best ones halved the false calls, but they needed to fall to less than a fiftieth.
+4. **Plan 27 came closest,** because it asks a person. It is not an automatic count.
+
+### The set
+
+- Tan S, Ortiz-Gagné S, Beaudoin-Gagnon N, et al. Icentia11k Single Lead Continuous Raw Electrocardiogram Dataset, version 1.0.
+  PhysioNet, 2022. doi:10.13026/kk0v-r952

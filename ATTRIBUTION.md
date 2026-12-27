@@ -26,6 +26,14 @@ Papers that the sets ask for:
 - Goldberger AL, Amaral LAN, Glass L, et al. PhysioBank, PhysioToolkit, and PhysioNet: components of a new research
   resource for complex physiologic signals. Circulation 2000;101(23):e215-e220.
 
+## Read in later plans, with nothing of it here
+
+| set | licence | record | part in the study |
+|---|---|---|---|
+| Icentia11k, version 1.0 | CC BY-NC-SA 4.0 | doi:10.13026/kk0v-r952 | plans 17 to 27; only pooled results are in [`WHAT-DID-NOT-WORK.md`](WHAT-DID-NOT-WORK.md) |
+
+No net in this repository learned from Icentia11k. No signal, label or setting from it is here.
+
 ## Named in the plans, not read
 
 Plan 15 names two sets for a blind test: the St Petersburg INCART database (doi:10.13026/C2V88N) and the MIT-BIH

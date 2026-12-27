@@ -5,8 +5,9 @@ abstract: >-
   Klopytat marks premature ventricular beats in a finished one-lead ECG and
   refuses the beats that it cannot read. The nets were fitted on openly
   licensed MIT-BIH recordings only. Each plan was fixed and time-stamped before
-  its scores. No blind test ran, and the program met its limits only on the
-  records that built it. It failed a second line about beats inside noise. The
+  its scores. The program met its limits only on the records that built it. It
+  failed on 1,000 new people, and it failed a second line about beats inside
+  noise. The blind test of plan 15 did not run. The
   repository holds the frozen program, the stamped plans, the results and the
   study code. Code under Apache-2.0; nets, texts and results under CC BY 4.0.
   Not a medical device.
@@ -15,7 +16,7 @@ authors:
   - family-names: Planicka
     given-names: Michal
     orcid: "https://orcid.org/0009-0008-3501-3596"
-version: 0.1.1
+version: 0.1.2
 date-released: "2026-12-27"
 license:
   - Apache-2.0

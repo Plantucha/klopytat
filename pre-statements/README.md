@@ -15,7 +15,7 @@ Each plan fixed its limits before its own scores. Each plan knew the results of 
 | 14 | fail, by one figure in one run | plan: `.ots` |
 | 15 | pass on development records; the second line about noise failed | plan: `.ots` |
 
-Plans 1 to 11 gave no program that passed, and they are not here. [`WHAT-DID-NOT-WORK.md`](../WHAT-DID-NOT-WORK.md) gives the idea and the result of each one. No blind test ran after any plan.
+Plans 1 to 11 gave no program that passed, and they are not here. [`WHAT-DID-NOT-WORK.md`](../WHAT-DID-NOT-WORK.md) gives the idea and the result of each one. The blind test of plan 15 did not run.
 
 ## The texts here are not byte for byte the stamped texts
 
