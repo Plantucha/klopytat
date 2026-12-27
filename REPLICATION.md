@@ -31,7 +31,7 @@ The programs in `study/` are the record of what ran in plans 12 to 15. Three thi
 - each file got its licence line.
 
 **The chain does not run from this repository alone.** Plan 12 starts from beat lists, noise measures and row lists that the
-programs of earlier plans wrote. Those plans gave no program that passed, and their code is not here. I did not run the
+programs of earlier plans wrote. Those plans gave no program that passed, and their code is not here. [`WHAT-DID-NOT-WORK.md`](WHAT-DID-NOT-WORK.md) lists them. I did not run the
 training again from this folder. The frozen program does run from this folder alone, and the known answer tests it.
 
 The order was: `prep.py`, `prep2.py`, `mkmix.py`, `exp12.mjs`, `geo12.py`, `net12.py`, `net13.py`, `geo13.py`, then

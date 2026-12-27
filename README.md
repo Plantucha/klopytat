@@ -117,7 +117,9 @@ The last check shows that the program runs and gives the same answer. It says no
 
 | folder | what it holds | licence |
 |---|---|---|
+| [`WHAT-DID-NOT-WORK.md`](WHAT-DID-NOT-WORK.md) | plans 1 to 14: each idea, its result and why it stopped | CC BY 4.0 |
 | [`frozen/plan-15/`](frozen/plan-15/) | the program as it was frozen: code and beat detector | Apache-2.0 |
+| `frozen/plan-15/engine/tools/` | two build files of Tepna; `beats.mjs` reads both to load the detector, so the program needs them | Apache-2.0 |
 | `frozen/plan-15/runs/` | the nets, the merges and the refusal limits | CC BY 4.0 |
 | `frozen/plan-15/engine/ecg-klimbat-feature-net-v0.4.0-f16.json` | a sleep net of Klimbat that the detector file loads; no PVC call uses it | CC BY 4.0 |
 | [`pre-statements/`](pre-statements/) | the plans 12 to 15, their time stamps and their results | CC BY 4.0 |

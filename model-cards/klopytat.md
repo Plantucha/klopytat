@@ -4,7 +4,7 @@
   SPDX-License-Identifier: CC-BY-4.0
 -->
 
-# Model card: Klopytat 0.1.0 (plan 15, arm T, run 3)
+# Model card: Klopytat 0.1.1 (plan 15, arm T, run 3)
 
 **Not a medical device.** A mark on a beat is not a diagnosis. Do not change a treatment because of it.
 
