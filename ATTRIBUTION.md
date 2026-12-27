@@ -17,6 +17,8 @@ If you use or pass on the nets, keep this file with them and cite the sets.
 | MIT-BIH Normal Sinus Rhythm Database (`nsrdb`) | ODC-By 1.0 | doi:10.13026/C2NK5R | nine records, in the same folds |
 | MIT-BIH Noise Stress Test Database (`nstdb`) | ODC-By 1.0 | doi:10.13026/C2HS3T | minutes 0 to 15 of the three noise records |
 
+The text of ODC-By 1.0 is at <https://opendatacommons.org/licenses/by/1-0/>.
+
 Papers that the sets ask for:
 
 - Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia Database. IEEE Eng in Med and Biol 2001;20(3):45-50.
@@ -34,7 +36,7 @@ label of the two sets for this program, and there is no figure of them.
 
 | part | source | licence |
 |---|---|---|
-| `frozen/plan-15/engine/`, all files but the one below | [Tepna](https://github.com/Plantucha/Tepna), commit `f95aa3e1f`, doi:10.5281/zenodo.22068939 | Apache-2.0 |
+| `frozen/plan-15/engine/`, all files but the one below | [Tepna](https://github.com/Plantucha/Tepna), commit `f95aa3e1f` of [pull request 8308](https://github.com/Plantucha/Tepna/pull/8308), doi:10.5281/zenodo.22068939 | Apache-2.0 |
 | `frozen/plan-15/engine/ecg-klimbat-feature-net-v0.4.0-f16.json` | Klimbat, release 0.4.0, doi:10.5281/zenodo.25029926 | CC BY 4.0 |
 
 The Klimbat file is a sleep net. The detector file loads it, and no PVC call uses it. Its fit used twelve open
