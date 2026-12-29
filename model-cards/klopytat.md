@@ -8,6 +8,8 @@
 
 **Not a medical device.** A mark on a beat is not a diagnosis. Do not change a treatment because of it.
 
+**If the signal is upside down, this program makes many more false PVC calls.** Check the direction first.
+
 | | |
 |---|---|
 | Input | one ECG lead, whole microvolts, 130 Hz, a finished recording |
