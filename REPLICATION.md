@@ -14,7 +14,7 @@ They cannot show that nobody looked at a score first. No second group has repeat
 1. **The hashes, the stamps and the known answer** (no data). The commands are in [`README.md`](README.md),
    "Check it". Add `ots verify` for the Bitcoin proofs.
 2. **The calls on a public record**. Get a record of `mitdb`. Make a 130 Hz signal of its first
-   channel, as `read` and `to130` in `study/prep.py` do. Then run `beats.mjs` and `tools/run3.py`. The nets trained on
+   channel, as `read` and `to130` in `study/prep.py` do. Then run `tools/direction.py`. The nets trained on
    `mitdb`, so your figures will be too good.
 3. **The training** (it needs a graphics card). This is not a one-command repeat. See the next section.
 4. **The blind test** (nobody has done it). Plan 15, sections 6 and 7, fixes the two sets, the labels and the limits.

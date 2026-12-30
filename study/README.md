@@ -7,7 +7,7 @@
 # The programs of plans 12 to 15
 
 These programs trained and scored. They are a record. They do not run from this repository alone. The reason and the order
-are in [`REPLICATION.md`](../REPLICATION.md). To use Klopytat, take `frozen/plan-15/` and `tools/run3.py`.
+are in [`REPLICATION.md`](../REPLICATION.md). To use Klopytat, take `frozen/plan-15/` and `tools/direction.py`.
 
 | file | what it does |
 |---|---|

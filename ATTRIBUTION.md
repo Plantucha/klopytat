@@ -30,7 +30,7 @@ Papers that the sets ask for:
 
 | set | licence | record | part in the study |
 |---|---|---|---|
-| Icentia11k, version 1.0 | CC BY-NC-SA 4.0 | doi:10.13026/kk0v-r952 | plans 17 to 27; only pooled results are in [`WHAT-DID-NOT-WORK.md`](WHAT-DID-NOT-WORK.md) |
+| Icentia11k, version 1.0 | CC BY-NC-SA 4.0 | doi:10.13026/kk0v-r952 | plans 17 to 25 and 27; only pooled results are in [`WHAT-DID-NOT-WORK.md`](WHAT-DID-NOT-WORK.md) |
 
 No net in this repository learned from Icentia11k. No signal, label or setting from it is here.
 
@@ -45,6 +45,7 @@ label of the two sets for this program, and there is no figure of them.
 | part | source | licence |
 |---|---|---|
 | `frozen/plan-15/engine/`, all files but the one below | [Tepna](https://github.com/Plantucha/Tepna), commit `f95aa3e1f` of [pull request 8308](https://github.com/Plantucha/Tepna/pull/8308), doi:10.5281/zenodo.22068939 | Apache-2.0 |
+| the direction rule in `tools/direction.py`, and its copy in `tests/ecgdex-wave.js` | [Tepna](https://github.com/Plantucha/Tepna), commit `796900c536` | Apache-2.0 |
 | `frozen/plan-15/engine/ecg-klimbat-feature-net-v0.4.0-f16.json` | Klimbat, release 0.4.0, doi:10.5281/zenodo.25029926 | CC BY 4.0 |
 
 The Klimbat file is a sleep net. The detector file loads it, and no PVC call uses it. Its fit used twelve open

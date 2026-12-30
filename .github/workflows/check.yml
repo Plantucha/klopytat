@@ -33,3 +33,5 @@ jobs:
           python -m pip install -r requirements.txt
       - name: The known answer on a made-up ECG
         run: python tests/known_answer.py "$RUNNER_TEMP/klopytat"
+      - name: The direction check on made-up signals
+        run: python tests/direction_test.py --work "$RUNNER_TEMP/direction"

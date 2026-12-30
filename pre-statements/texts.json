@@ -1,38 +1,44 @@
 {
  "pre-statements/plan-12/PLAN12-DETAILS.md": {
-  "original_sha256": "fe52cdc723b4496d4f5c27c257f86749ace4e18b8827a2a95d735df307ea7b90",
   "numbers_removed": 0,
+  "original_sha256": "fe52cdc723b4496d4f5c27c257f86749ace4e18b8827a2a95d735df307ea7b90",
   "sha256_here": "fe52cdc723b4496d4f5c27c257f86749ace4e18b8827a2a95d735df307ea7b90",
   "stamped": true
  },
  "pre-statements/plan-12/PLAN12.md": {
-  "original_sha256": "ef52eab0794935b0738ff99f4775a6717185ca095721a25ea573df5fa5a113bc",
   "numbers_removed": 3,
+  "original_sha256": "ef52eab0794935b0738ff99f4775a6717185ca095721a25ea573df5fa5a113bc",
   "sha256_here": "0f266011b40057ca3471a53b8d311b49049304d93729263c0bbdc84300582ab9",
   "stamped": true
  },
  "pre-statements/plan-13/PLAN13-DETAILS.md": {
-  "original_sha256": "4eeb3b357dcba4b0faa3a3aefcb98934f0db02a4e43d44a3221bf683c45f1e73",
   "numbers_removed": 0,
+  "original_sha256": "4eeb3b357dcba4b0faa3a3aefcb98934f0db02a4e43d44a3221bf683c45f1e73",
   "sha256_here": "4eeb3b357dcba4b0faa3a3aefcb98934f0db02a4e43d44a3221bf683c45f1e73",
   "stamped": false
  },
  "pre-statements/plan-13/PLAN13.md": {
-  "original_sha256": "9ad85fbf52696fcc0536739104fa3817f45f09efa7cd65854bc351e786c3b8a5",
   "numbers_removed": 3,
+  "original_sha256": "9ad85fbf52696fcc0536739104fa3817f45f09efa7cd65854bc351e786c3b8a5",
   "sha256_here": "8d341057661bdffc08d568941f0880f2a7bba53f1b02f1318c9108cc063270c5",
   "stamped": true
  },
  "pre-statements/plan-14/PLAN14.md": {
-  "original_sha256": "8f2f63b18c6e48cc05881a051e058272f39a2faa157b4a87d3a12ccd84ecc02c",
   "numbers_removed": 1,
+  "original_sha256": "8f2f63b18c6e48cc05881a051e058272f39a2faa157b4a87d3a12ccd84ecc02c",
   "sha256_here": "b2460b81ed4b424767b40bb1a0d67e29d5129f513e75cbf69e9c461bbbb3ac89",
   "stamped": true
  },
  "pre-statements/plan-15/PLAN15.md": {
-  "original_sha256": "dd23b189c481b13557367ed21a673b92c844d241159a02b61be9eb3c9db50b19",
   "numbers_removed": 1,
+  "original_sha256": "dd23b189c481b13557367ed21a673b92c844d241159a02b61be9eb3c9db50b19",
   "sha256_here": "2a6f62e600ac5ca7a589d57067e619d131536d9bec216b5214ceb40b4e5eadb2",
+  "stamped": true
+ },
+ "pre-statements/plan-28/PLAN28.md": {
+  "numbers_removed": 7,
+  "original_sha256": "8145692d16f9943271d398bff90eca4ab4c330a2e8621d0b7696e18f449bbe7b",
+  "sha256_here": "fe5dc4d3be12294552e97f2f98d06b55eba080a5be1d76fa7abf31bd1af12443",
   "stamped": true
  }
 }

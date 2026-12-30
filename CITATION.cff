@@ -7,7 +7,9 @@ abstract: >-
   licensed MIT-BIH recordings only. Each plan was fixed and time-stamped before
   its scores. The program met its limits only on the records that built it. It
   failed on 1,000 new people, and it failed a second line about beats inside
-  noise. The blind test of plan 15 did not run. The
+  noise. The blind test of plan 15 did not run. Version 0.2.0 adds a check of
+  the signal direction. Its test read the records that built the program, and it
+  says nothing about new people. The
   repository holds the frozen program, the stamped plans, the results and the
   study code. Code under Apache-2.0; nets, texts and results under CC BY 4.0.
   Not a medical device.
@@ -16,8 +18,8 @@ authors:
   - family-names: Planicka
     given-names: Michal
     orcid: "https://orcid.org/0009-0008-3501-3596"
-version: 0.1.3
-date-released: "2026-12-27"
+version: 0.2.0
+date-released: "2026-12-30"
 license:
   - Apache-2.0
   - CC-BY-4.0

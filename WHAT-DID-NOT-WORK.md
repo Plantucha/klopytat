@@ -6,7 +6,8 @@
 
 # What did not work
 
-Klopytat has 27 plans up to now. One passed: plan 15, on the records that built it. This page lists the others: the
+Klopytat has 28 plans up to now. Plan 15 passed, on the records that built it. Plan 28 passed on the same records, for the
+[direction check](README.md#the-direction-check-on-the-records-that-built-the-program) only. This page lists the others: the
 idea, the result and the reason that each one stopped. A failed idea can save the next group some time.
 
 **The most important failure is the released program itself.** On 1,000 new people it did not meet its limits. See
@@ -99,7 +100,7 @@ Plan 16 took the mean of three trained runs of plan 15, on the same old records.
 
 ## Plans 17 to 27: new people
 
-These plans used Icentia11k: people with a one-lead recorder on the chest, 70 minutes from each. The program never saw
+These plans, all but plan 26, used Icentia11k: people with a one-lead recorder on the chest, 70 minutes from each. The program never saw
 these people before plan 17. "False per hour" counts only the people who have no PVC label.
 
 **What this repository holds from them:** the pooled results below, and nothing else. The licence of the set (CC BY-NC-SA 4.0) forbids
@@ -140,8 +141,9 @@ After plan 17, each plan read people that an earlier plan had read. So these are
 | 25 | New nets that compare each beat with the other beats of its record, and a second beat finder | found 0.80, precision 0.32, 67 false per hour | The false calls fell by 5 %; the plan asked for 50 %. The second finder brought back 30 of 918 lost PVCs. |
 | 27 | Show a person one strip for each group of similar calls | the best setting inside the strip limit: found 0.749, precision 0.91 | The limit was 0.75. A program played the person and never erred, so a real person would do worse. Settings that found more needed too many strips. |
 
-In this table, a plan "hurts" a person if it removes more of that person's found PVCs than the plan allows. Plan 26 asks another question,
-and it has not run.
+In this table, a plan "hurts" a person if it removes more of that person's found PVCs than the plan allows. Plan 26 asked
+another question: what does a signal that is upside down do to the program? It read the records that built the program, and no
+new people. Its figures are not here. It led to the warning on the model card and to plan 28.
 
 ### What these plans show
 
