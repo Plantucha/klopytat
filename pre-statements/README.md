@@ -16,7 +16,7 @@ Each plan fixed its limits before its own scores. Each plan knew the results of 
 | 15 | pass on development records; the second line about noise failed | plan: `.ots` |
 | 28 | pass on the records that built the program; it tests the direction check only | plan: `.ots` |
 
-Plans 1 to 11 gave no program that passed, and they are not here. Plans 16 to 27 are not here either. [`WHAT-DID-NOT-WORK.md`](../WHAT-DID-NOT-WORK.md) gives the idea and the result of each one. The blind test of plan 15 did not run.
+Plans 1 to 11 gave no program that passed, and they are not here. Plans 16 to 27 are not here either. [`WHAT-DID-NOT-WORK.md`](../WHAT-DID-NOT-WORK.md) gives the idea and the result of each one, except plan 26. For plan 26, it gives the question and no result. The blind test of plan 15 did not run.
 
 ## The texts here are not byte for byte the stamped texts
 
@@ -31,7 +31,7 @@ You cannot check from this folder that the original differs only in the numbers.
 
 `PLAN12-DETAILS.md`, `PLAN13-DETAILS.md` and the frozen program are the originals, byte for byte.
 
-The result texts had no stamp. In them, the words "and stay private" and one message number are gone.
+The result texts of plans 12 to 15 had no stamp. In them, the words "and stay private" and one message number are gone. The result text of plan 28 is new, and it has no stamp.
 
 ## Words in the texts
 

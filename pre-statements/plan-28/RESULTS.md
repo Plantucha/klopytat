@@ -11,7 +11,7 @@
 - **These 53 records built the program.** So the run can show harm. It says nothing about new people.
 - **Each figure is too good, for both programs.** The program takes the mean of five callers, and four of them trained on each record.
 - **The program itself turned the recordings over.** A strap that a person wears upside down can differ.
-- An outside audit read `mitdb` before this run.
+- An outside audit read `mitdb` before this run. Plan 26 also read these records before it.
 - The false calls come from the nine quiet people only.
 - The program that scored this run is not here. It reads the private work folder.
 
@@ -44,8 +44,9 @@ The interval holds 95 % of 1,000 draws of people.
 | B4 | false calls: they rise by at most 0.3 per hour | pass |
 | B5 | B2 to B4 hold for the turned signal against the stored one | pass |
 
-As stored, 49 of the 53 records read `up`. Turned over, 34 read `turned`, 15 read `not clear` and four read `up`. In a record that
-reads `not clear`, the program gives a call only where both directions agree.
+As stored, 49 of the 53 records read `up`. Turned over, 34 read `turned`, 15 read `not clear` and four read `up`. None of these
+four read `up` as stored. So each of them changed its state with the turn. In a record that reads `not clear`, the program gives a
+call only where both directions agree.
 
 The second choice of the plan did not run, because no line failed.
 

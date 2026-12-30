@@ -120,6 +120,8 @@ Plan 28 fixed five limits before the run, and all five passed. The run read 53 r
 
 - **Each figure here is too good.** The program takes the mean of five callers, and four of them trained on each record. So do
   not compare this table with the table above, where each record had only the caller that did not see it.
+- **The check often cannot tell the direction.** Of the 53 records that the program turned over, 34 read `turned`, 15 read
+  `not clear` and four read `up`. None of these four read `up` as stored.
 - **The figures do not show that the check finds PVCs better.** The limits asked only that it does no harm.
 - An outside audit read `mitdb` before this run.
 - The false calls come from the nine quiet people only.
@@ -129,7 +131,8 @@ The limits and the intervals are in [`pre-statements/plan-28/RESULTS.md`](pre-st
 
 ## How it works
 
-1. The beat detector of Tepna finds the beats at 130 Hz. The direction check gives it the signal that points up.
+1. The beat detector of Tepna finds the beats at 130 Hz. When the direction is clear, the direction check
+   gives it the signal that points up. For `not clear` and `changes`, the detector runs on both signals.
 2. Ten small nets read eight seconds of signal around each beat.
 3. Eighteen measures compare the beat with the normal beat of the record in shape, size and time.
 4. A small net joins the two. A score above 0 is a PVC call.
@@ -140,6 +143,7 @@ The limits and the intervals are in [`pre-statements/plan-28/RESULTS.md`](pre-st
 You need Node 22 and Python 3.12 with the packages of `requirements.txt`. It runs on the processor.
 
 ```sh
+mkdir -p work
 python tools/made_up.py work/a.i16 work/a.truth.json        # a made-up ECG; or bring your own signal
 python tools/direction.py --program . --signals work --out out --expect 1 a     # writes out/a.direction.json
 ```
